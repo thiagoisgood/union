@@ -91,13 +91,18 @@ export function Sources() {
                 <div className="source-badges">
                   <span className="chip">{s.publisher}</span>
                   {isHomepage(s.url) && <span className="chip chip-ghost">站点入口</span>}
+                  {!s.url && <span className="chip chip-ghost">原文链接待补</span>}
                 </div>
                 <time>{s.published_at}</time>
               </div>
               <h3>
-                <a href={s.url} target="_blank" rel="noreferrer noopener">
-                  {s.title}
-                </a>
+                {s.url ? (
+                  <a href={s.url} target="_blank" rel="noreferrer noopener">
+                    {s.title}
+                  </a>
+                ) : (
+                  <span>{s.title}</span>
+                )}
               </h3>
               <p>{s.note}</p>
               <code>{s.key}</code>

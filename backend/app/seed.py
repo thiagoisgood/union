@@ -23,7 +23,7 @@ from .models import (
 from .news_data import NEWS, NEWS_SOURCES
 
 UNKNOWN = -1
-SEED_VERSION = "132"
+SEED_VERSION = "133"
 
 # 定时任务写入的增量数据（新闻、来源、更新日志）。文件随镜像打进容器，
 # 内容变更时提升 version，seed 据此重新灌库。
@@ -856,6 +856,14 @@ def seed(db: Session) -> None:
                 note="2026 会员 11511 人，2025 为 11388 人；新加入 2422 人；2023 首批会员 3796 人，连续四年续约率接近 40%",
             ),
             Source(
+                key="club-2026-member-close",
+                title="2026 年度会员通道关闭与年度回顾",
+                publisher="陕西联合足球俱乐部 · 会员公告",
+                url="",
+                published_at="2026-11-04",
+                note="2026 年度会员通道自 2025-12-27 开启，累计 15903 人成为会员；2026-11-04 关闭年度加入渠道；2027 年度通道将于 2026 年度会员大会后开放，具体时间待公布。由站长提供的俱乐部公告内容，原文链接待补。",
+            ),
+            Source(
                 key="sohu-2026-member-open",
                 title="陕西联合足球俱乐部 2026 年会员通道重磅开启，1.2 万名球迷共同参与俱乐部决策",
                 publisher="搜狐 · 时光逸趣",
@@ -1319,7 +1327,7 @@ def seed(db: Session) -> None:
             stadium="西安国际足球中心",
             capacity=60235,
             market_value="€3.3M",
-            members=11511,
+            members=15903,
             former_names="陕西彬州辉龙足球俱乐部 → 陕西长安联合足球俱乐部 → 陕西联合足球俱乐部",
             summary=(
                 "陕西联合是一家以会员制为基础、由球迷共同参与治理的职业足球俱乐部。"
@@ -2264,6 +2272,9 @@ def seed(db: Session) -> None:
             FanEvent(date="2026-01-27", name="第 5 号终身荣誉会员选举", location="线上",
                      attendance=1801, description="1801 名会员参与投票，陕西省球迷协会荣誉会长柯兴平以 1046 票当选第 5 号终身荣誉会员。",
                      source_key="sohu-ke-xingping"),
+            FanEvent(date="2026-11-04", name="2026 年度会员通道关闭", location="线上",
+                     attendance=None, description="2026 年度会员通道自 2025 年 12 月 27 日开启，累计 15903 人成为会员；俱乐部为保障会员权益于 11 月 4 日关闭加入渠道，2027 年度通道将于 2026 年度会员大会后开放。",
+                     source_key="club-2026-member-close"),
             FanEvent(date="2026-11-07", name="2026 赛季收官战", location="西安国际足球中心",
                      attendance=38798, description="中甲第 30 轮陕西联合 4:0 广西恒宸，38798 名观众到场，为当轮中甲上座人数之首。",
                      source_key="dqd-team"),
@@ -2272,6 +2283,7 @@ def seed(db: Session) -> None:
 
     db.add_all(
         [
+            DevProgress(loop_index=102, phase="阶段一百零二", title="更新 2026 年度会员信息：通道关闭与年度回顾", status="completed", completed_at="2026-11-30", detail="按俱乐部 2026 年度会员公告更新球迷大会页：2026 年度会员通道自 2025-12-27 开启，至 2026-11-04 关闭，累计 15903 人成为会员，较 2025 年的 11388 人净增 4515 人。Fans 页会员总数 11511 → 15903，新增「2026 会员年度回顾」小节，记录西安国际足球中心首个赛季主场、专题研讨会与会员代表常设会议、会员足球交流赛 / mini 会员足球趣味赛 / 会员电竞赛 / 一线队训练开放日、公益活动，以及 2027 年度通道将在 2026 年度会员大会后开放。会员构成图保留 2026-03 报道口径并注明其余会员含 3 月后新增；Club.members 同步为 15903；新增来源 1 条与球迷事件 1 条；SEED_VERSION 132 → 133。"),
             DevProgress(loop_index=1, phase="阶段一", title="资料调研与项目骨架", status="completed",
                         completed_at="2026-11-09",
                         detail="完成俱乐部资料调研与来源整理；搭建 React + FastAPI + PostgreSQL 架构；上线首页、历史时间线、开发进度与数据来源页面。"),

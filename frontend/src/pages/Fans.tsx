@@ -7,8 +7,9 @@ import { baseTextStyle, chartColors, Chart } from "../components/Chart";
 import { Reveal } from "../components/Reveal";
 import { useApi } from "../hooks";
 
-const MEMBERS_2026 = 11511;
+const MEMBERS_2026 = 15903;
 const MEMBERS_2025 = 11388;
+// 2026-03 报道时的累计新加入人数；3 月之后的新增未单独公布
 const NEW_2026 = 2422;
 const RETURNING = MEMBERS_2026 - NEW_2026;
 const FOUNDING = 3796;
@@ -16,6 +17,14 @@ const FIRST_DAY_2026 = 5592;
 const FIRST_DAY_2025 = 2423;
 const FAN_STAKE = 35;
 const NET_GROWTH = MEMBERS_2026 - MEMBERS_2025;
+const CLOSE_DATE = "2026-11-04";
+
+const memberActivities = [
+  "俱乐部联合董事监事办公室举行多次专题研讨会与会员代表常设会议。",
+  "举办会员足球交流赛、mini 会员足球趣味赛与会员电竞赛。",
+  "组织一线队训练开放日，让会员走进球队日常。",
+  "联合会员力量组织多次公益活动。",
+];
 
 const terraceAssets: Asset[] = [
   {
@@ -117,7 +126,7 @@ const governance = [
   { value: "35%", label: "球迷非营利机构持有俱乐部股份" },
   { value: "281", label: "会员代表投票通过 2026 四大目标" },
   { value: "3,480 / 3,780", label: "俱乐部更名会员投票赞成票 / 总票数" },
-  { value: "11,511", label: "2026 年会员总数（截至 2026-03 报道）" },
+  { value: "15,903", label: "2026 年度会员总数（通道关闭时）" },
 ];
 
 export function Fans() {
@@ -137,7 +146,7 @@ export function Fans() {
     const total = growthMode === "total";
     const names = total ? ["2023 创始会员", "2025 会员", "2026 会员"] : ["2025 首日", "2026 首日"];
     const values = total ? [FOUNDING, MEMBERS_2025, MEMBERS_2026] : [FIRST_DAY_2025, FIRST_DAY_2026];
-    const max = total ? 14000 : 7000;
+    const max = total ? 18000 : 7000;
     return {
       backgroundColor: "transparent",
       grid: { left: 48, right: 24, top: 42, bottom: 44 },
@@ -208,8 +217,8 @@ export function Fans() {
           itemStyle: { borderColor: chartColors.bg, borderWidth: 3 },
           label: { show: false },
           data: [
-            { name: "2026 新加入", value: NEW_2026, itemStyle: { color: chartColors.red } },
-            { name: "存量 / 续费会员", value: RETURNING, itemStyle: { color: chartColors.gold } },
+            { name: "截至 2026-03 新加入", value: NEW_2026, itemStyle: { color: chartColors.red } },
+            { name: "其余会员", value: RETURNING, itemStyle: { color: chartColors.gold } },
           ],
         },
       ],
@@ -256,7 +265,7 @@ export function Fans() {
           投票决定名称与赛季方案、在会员大会上审议运营与竞训报告。
         </p>
         <div className="page-stats">
-          <div><strong>{MEMBERS_2026.toLocaleString()}</strong><span>2026 注册会员</span></div>
+          <div><strong>{MEMBERS_2026.toLocaleString()}</strong><span>2026 年度会员</span></div>
           <div><strong>{FOUNDING.toLocaleString()}</strong><span>2023 创始会员</span></div>
           <div><strong>3</strong><span>届会员大会</span></div>
           <div><strong>{FAN_STAKE}%</strong><span>球迷机构持股</span></div>
@@ -266,11 +275,13 @@ export function Fans() {
       <section className="section">
         <div className="section-head">
           <p className="kicker">MEMBERSHIP</p>
-          <h2>从首批 3,796 到 11,511</h2>
+          <h2>从首批 3,796 到 15,903</h2>
           <p className="section-note">
-            会员制从 2023 年起步。2026 年会员总数达到 11,511 人，其中新加入 2,422 人，
-            较 2025 年的 11,388 人净增 {NET_GROWTH} 人。2023 年数字为首批创始会员，而非当年会员总数；
-            2024 年会员总数暂未找到可靠公开数据。<Link to="/sources">来源 →</Link>
+            会员制从 2023 年起步。2026 年度会员通道自 2025 年 12 月 27 日开启，至 {CLOSE_DATE} 关闭，
+            累计 {MEMBERS_2026.toLocaleString()} 人成为会员，较 2025 年的 {MEMBERS_2025.toLocaleString()} 人
+            净增 {NET_GROWTH.toLocaleString()} 人。2026 年 3 月报道时累计新加入 2,422 人，此后新增人数未单独公布。
+            2023 年数字为首批创始会员，而非当年会员总数；2024 年会员总数暂未找到可靠公开数据。
+            <Link to="/sources">来源 →</Link>
           </p>
         </div>
 
@@ -316,7 +327,7 @@ export function Fans() {
                 <Chart
                   option={compositionOption}
                   height={260}
-                  label={`2026 会员构成：新加入 ${NEW_2026.toLocaleString()} 人、存量或续费 ${RETURNING.toLocaleString()} 人`}
+                  label={`2026 会员构成：截至 2026-03 新加入 ${NEW_2026.toLocaleString()} 人、其余会员 ${RETURNING.toLocaleString()} 人`}
                 />
                 <div className="chart-center">
                   <strong>{MEMBERS_2026.toLocaleString()}</strong>
@@ -324,19 +335,79 @@ export function Fans() {
                 </div>
               </div>
               <div className="legend-row">
-                <span><i className="dot" style={{ background: chartColors.red }} />新加入 {NEW_2026.toLocaleString()}</span>
-                <span><i className="dot" style={{ background: chartColors.gold }} />存量 / 续费 {RETURNING.toLocaleString()}</span>
+                <span><i className="dot" style={{ background: chartColors.red }} />截至 2026-03 新加入 {NEW_2026.toLocaleString()}</span>
+                <span><i className="dot" style={{ background: chartColors.gold }} />其余会员 {RETURNING.toLocaleString()}</span>
               </div>
+              <p className="chart-footnote">
+                「新加入」为 2026 年 3 月报道口径；3 月之后的新增人数未单独公布，已并入「其余会员」。
+              </p>
             </div>
           </Reveal>
         </div>
 
         <div className="attendance-strip fan-strip">
-          <div><strong>{NEW_2026.toLocaleString()}</strong><span>2026 新加入会员</span></div>
-          <div><strong>{RETURNING.toLocaleString()}</strong><span>存量 / 续费会员</span></div>
+          <div><strong>{MEMBERS_2026.toLocaleString()}</strong><span>2026 年度会员总数</span></div>
+          <div><strong>{NEW_2026.toLocaleString()}</strong><span>截至 2026-03 新加入</span></div>
           <div><strong>{FIRST_DAY_2026.toLocaleString()}</strong><span>2026 首日开售</span></div>
           <div><strong>+130%</strong><span>首日开售同比</span></div>
           <div><strong>≈ 40%</strong><span>创始会员持续续约率</span></div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="section-head">
+          <p className="kicker">SEASON 2026</p>
+          <h2>2026 会员年度回顾</h2>
+          <p className="section-note">
+            从 2025 年 12 月 27 日通道开启，到 {CLOSE_DATE} 关闭，{MEMBERS_2026.toLocaleString()} 名会员
+            构成了这一年的看台与共同体。
+          </p>
+        </div>
+
+        <div className="grid grid-2">
+          <Reveal>
+            <div className="card governance-card">
+              <p className="kicker">FIRST SEASON AT THE NEW HOME</p>
+              <h3>在西安国际足球中心共同见证</h3>
+              <p>
+                2026 赛季是陕西联合首次使用西安国际足球中心作为主场，广大球迷会员在这里
+                共同见证了球队的 2026 赛季中甲联赛征程。会员对俱乐部的信任与支持，
+                是西北狼前进路上最坚定的后盾。
+              </p>
+              <div className="governance-list">
+                {memberActivities.map((a) => (
+                  <div key={a}>
+                    <span>{a}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal delay={80}>
+            <div className="card governance-card">
+              <p className="kicker">MEMBERSHIP WINDOW</p>
+              <h3>2026 年度通道已关闭</h3>
+              <p>
+                为保障会员权益，俱乐部决定于 {CLOSE_DATE} 关闭 2026 年度会员加入渠道。
+                2027 年度会员加入渠道将于 2026 年度会员大会后开放，具体开放时间将在决定后公布。
+              </p>
+              <div className="governance-list">
+                <div>
+                  <strong>{MEMBERS_2026.toLocaleString()}</strong>
+                  <span>2026 年度会员总数（通道关闭时）</span>
+                </div>
+                <div>
+                  <strong>{CLOSE_DATE}</strong>
+                  <span>2026 年度会员通道关闭</span>
+                </div>
+                <div>
+                  <strong>待公布</strong>
+                  <span>2027 年度通道开放时间（会员大会后）</span>
+                </div>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
