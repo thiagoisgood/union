@@ -3,3 +3,7 @@
 {"ts": "20261123-155911", "status": "success", "accepted": 2, "commit": "fa5588bd62fb4ebcbad433b6fc57c222be176c58", "tag": "site-20261123-1559"}
 {"ts": "20261124-081702", "status": "no_new_items", "candidates": 2}
 {"ts": "20261125-081702", "status": "success", "accepted": 1, "commit": "3924ff8267c2caacc57ab62b9888b791ed366747", "tag": "site-20261125-0817"}
+{"ts": "20261126-081701", "status": "no_new_items", "candidates": 1}
+{"ts": "20261127-081701", "status": "no_new_items", "candidates": 0}
+{"ts": "20261128-081701", "status": "no_new_items", "candidates": 0}
+{"ts": "20261129-081701", "status": "no_new_items", "candidates": 0}
