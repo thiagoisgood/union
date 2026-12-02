@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated_at": "2026-11-30T08:17:02+08:00",
+  "version": 4,
+  "updated_at": "2026-12-02T08:17:02+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -33,6 +33,14 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c2a242db92native.htm",
       "published_at": "2026-11-29",
       "note": "定时任务自动抓取（20261130-081701）"
+    },
+    {
+      "key": "zb-2026-12-01-6b0ed1a30da2",
+      "title": "【陕西联合球员动态】假期蓄力，双线赴欧深造",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0ed1a30da21native.htm",
+      "published_at": "2026-12-01",
+      "note": "定时任务自动抓取（20261202-081701）"
     }
   ],
   "news": [
@@ -75,6 +83,16 @@
       "is_controversy": false,
       "source_key": "zb-2026-11-29-6b0c2a242db9",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c2a242db92native.htm"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "【陕西联合球员动态】假期蓄力，双线赴欧深造",
+      "summary": "陕西联合球员钟文、魏志伟已抵达瑞士苏黎世草蜢足球俱乐部，开启为期两周的跟训；栾毅、金文旭、郭五岳同步启程前往荷兰邓伯什足球俱乐部，预计明日抵达。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-01-6b0ed1a30da2",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0ed1a30da21native.htm"
     }
   ],
   "updates": [
@@ -101,6 +119,14 @@
       "status": "completed",
       "completed_at": "2026-11-30",
       "detail": "自动抓取 2026-11-28 至 2026-11-30 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261130-081701.sql.gz。"
+    },
+    {
+      "loop_index": 102,
+      "phase": "阶段102",
+      "title": "定时更新：新增 1 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-02",
+      "detail": "自动抓取 2026-11-30 至 2026-12-02 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261202-081701.sql.gz。"
     }
   ]
 }
