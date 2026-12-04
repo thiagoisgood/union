@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updated_at": "2026-12-03T08:17:03+08:00",
+  "version": 6,
+  "updated_at": "2026-12-04T08:17:02+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -49,6 +49,14 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f9f2076491native.htm",
       "published_at": "2026-12-02",
       "note": "定时任务自动抓取（20261203-081702）"
+    },
+    {
+      "key": "zb-2026-12-03-6b11812787ce",
+      "title": "陕西联合球员栾毅、金文旭、郭五岳抵达荷兰邓伯什，正式投入跟训",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b11812787ce9native.htm",
+      "published_at": "2026-12-03",
+      "note": "定时任务自动抓取（20261204-081701）"
     }
   ],
   "news": [
@@ -111,6 +119,16 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-02-6b0f9f207649",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f9f2076491native.htm"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "陕西联合球员栾毅、金文旭、郭五岳抵达荷兰邓伯什，正式投入跟训",
+      "summary": "陕西联合球员栾毅、金文旭、郭五岳顺利抵达荷兰邓伯什足球俱乐部，正式投入跟训。🐺",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-03-6b11812787ce",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b11812787ce9native.htm"
     }
   ],
   "updates": [
@@ -153,6 +171,14 @@
       "status": "completed",
       "completed_at": "2026-12-03",
       "detail": "自动抓取 2026-12-01 至 2026-12-03 的直播吧足球资讯，筛选陕西联合相关 2 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261203-081702.sql.gz。"
+    },
+    {
+      "loop_index": 104,
+      "phase": "阶段104",
+      "title": "定时更新：新增 1 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-04",
+      "detail": "自动抓取 2026-12-02 至 2026-12-04 的直播吧足球资讯，筛选陕西联合相关 2 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261204-081701.sql.gz。"
     }
   ]
 }
