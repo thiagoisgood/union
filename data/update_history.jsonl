@@ -12,3 +12,6 @@
 {"ts": "20261202-081701", "status": "success", "accepted": 1, "commit": "a109a42a9ab1a3233c77d8fcb8ef652c49b21b17", "tag": "site-20261202-0817"}
 {"ts": "20261203-081702", "status": "success", "accepted": 1, "commit": "bd5e6a898dea5c2ab70b2a561d66a0fc04bead50", "tag": "site-20261203-0817"}
 {"ts": "20261204-081701", "status": "success", "accepted": 1, "commit": "445974169d917a51ce9f5477cf2080f376ab7d47", "tag": "site-20261204-0817"}
+{"ts": "20261205-081702", "status": "no_new_items", "candidates": 1}
+{"ts": "20261206-081701", "status": "no_new_items", "candidates": 0}
+{"ts": "20261207-081701", "status": "no_new_items", "candidates": 0}
