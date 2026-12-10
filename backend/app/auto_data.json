@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updated_at": "2026-12-08T08:17:02+08:00",
+  "version": 8,
+  "updated_at": "2026-12-10T08:17:03+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -65,6 +65,14 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1639055719cnative.htm",
       "published_at": "2026-12-07",
       "note": "定时任务自动抓取（20261208-081701）"
+    },
+    {
+      "key": "zb-2026-12-09-6b18fb5e6d9b",
+      "title": "陕西联合U20年龄段男子足球运动员公开招募试训通告",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18fb5e6d9b8native.htm",
+      "published_at": "2026-12-09",
+      "note": "定时任务自动抓取（20261210-081702）"
     }
   ],
   "news": [
@@ -147,6 +155,16 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-07-6b1639055719",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1639055719cnative.htm"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "陕西联合U20年龄段男子足球运动员公开招募试训通告",
+      "summary": "直播吧 2026-12-09 报道，详见原文。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-09-6b18fb5e6d9b",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18fb5e6d9b8native.htm"
     }
   ],
   "updates": [
@@ -205,6 +223,14 @@
       "status": "completed",
       "completed_at": "2026-12-08",
       "detail": "自动抓取 2026-12-06 至 2026-12-08 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261208-081701.sql.gz。"
+    },
+    {
+      "loop_index": 106,
+      "phase": "阶段106",
+      "title": "定时更新：新增 1 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-10",
+      "detail": "自动抓取 2026-12-08 至 2026-12-10 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261210-081702.sql.gz。"
     }
   ]
 }
