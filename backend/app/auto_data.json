@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updated_at": "2026-12-10T08:17:03+08:00",
+  "version": 9,
+  "updated_at": "2026-12-12T08:17:04+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -73,6 +73,22 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18fb5e6d9b8native.htm",
       "published_at": "2026-12-09",
       "note": "定时任务自动抓取（20261210-081702）"
+    },
+    {
+      "key": "zb-2026-12-11-6b1bc1978c8b",
+      "title": "陕西联合一线队开启2027赛季冬训",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1bc1978c8b0native.htm",
+      "published_at": "2026-12-11",
+      "note": "定时任务自动抓取（20261212-081702）"
+    },
+    {
+      "key": "zb-2026-12-11-6b1b65c01097",
+      "title": "评审团选今年中国十佳球衣：陕西联合二客居首，国足主场在列",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1b65c010970native.htm",
+      "published_at": "2026-12-11",
+      "note": "定时任务自动抓取（20261212-081702）"
     }
   ],
   "news": [
@@ -165,6 +181,26 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-09-6b18fb5e6d9b",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18fb5e6d9b8native.htm"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "陕西联合一线队开启2027赛季冬训",
+      "summary": "12月11日，陕西联合一线队完成集结，正式进入2027赛季备战周期。当天上午，全队在西安进行体能测试，教练组据此掌握球员假期归队后的身体数据，作为两个阶段训练强度安排的依据。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-11-6b1bc1978c8b",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1bc1978c8b0native.htm"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "评审团选今年中国十佳球衣：陕西联合二客居首，国足主场在列",
+      "summary": "由“不懂球”发起的2026本土球衣奖公布十佳球衣，陕西联合二客居首，国足主场在列。",
+      "category": "match",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-11-6b1b65c01097",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1b65c010970native.htm"
     }
   ],
   "updates": [
@@ -231,6 +267,14 @@
       "status": "completed",
       "completed_at": "2026-12-10",
       "detail": "自动抓取 2026-12-08 至 2026-12-10 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261210-081702.sql.gz。"
+    },
+    {
+      "loop_index": 107,
+      "phase": "阶段107",
+      "title": "定时更新：新增 2 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-12",
+      "detail": "自动抓取 2026-12-10 至 2026-12-12 的直播吧足球资讯，筛选陕西联合相关 2 条，通过校验 2 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261212-081702.sql.gz。"
     }
   ]
 }
