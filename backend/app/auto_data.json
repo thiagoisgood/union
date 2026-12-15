@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updated_at": "2026-12-12T08:17:04+08:00",
+  "version": 10,
+  "updated_at": "2026-12-15T08:17:03+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -89,6 +89,14 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1b65c010970native.htm",
       "published_at": "2026-12-11",
       "note": "定时任务自动抓取（20261212-081702）"
+    },
+    {
+      "key": "zb-2026-12-14-6b1f6aa177b7",
+      "title": "省港杯中国香港初选名单：孙铭谦、吴宇曦、巴拉克等中超球员在列",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f6aa177b70native.htm",
+      "published_at": "2026-12-14",
+      "note": "定时任务自动抓取（20261215-081702）"
     }
   ],
   "news": [
@@ -201,6 +209,16 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-11-6b1b65c01097",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1b65c010970native.htm"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "省港杯中国香港初选名单：孙铭谦、吴宇曦、巴拉克等中超球员在列",
+      "summary": "2027年省港杯将于明年1月6日以及1月13日进行两回合比赛，中国香港队日前公布初选名单，多位中超球员在列。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-14-6b1f6aa177b7",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f6aa177b70native.htm"
     }
   ],
   "updates": [
@@ -275,6 +293,14 @@
       "status": "completed",
       "completed_at": "2026-12-12",
       "detail": "自动抓取 2026-12-10 至 2026-12-12 的直播吧足球资讯，筛选陕西联合相关 2 条，通过校验 2 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261212-081702.sql.gz。"
+    },
+    {
+      "loop_index": 108,
+      "phase": "阶段108",
+      "title": "定时更新：新增 1 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-15",
+      "detail": "自动抓取 2026-12-13 至 2026-12-15 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261215-081702.sql.gz。"
     }
   ]
 }
