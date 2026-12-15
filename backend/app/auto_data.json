@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updated_at": "2026-12-15T08:17:03+08:00",
+  "version": 11,
+  "updated_at": "2026-12-15T16:56:05+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -97,6 +97,22 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f6aa177b70native.htm",
       "published_at": "2026-12-14",
       "note": "定时任务自动抓取（20261215-081702）"
+    },
+    {
+      "key": "dqd-2026-12-15-duanyunzi",
+      "title": "段云子已跟训，有望加盟陕西联合",
+      "publisher": "懂球帝",
+      "url": "https://www.dongqiudi.com/articles/6758824.html",
+      "published_at": "2026-12-15",
+      "note": "转会动态：跟训，媒体称基本谈妥，尚未官宣"
+    },
+    {
+      "key": "sina-2026-09-22-football-expo",
+      "title": "重磅官宣！陕西联合足球俱乐部成为2026中国西部首届足球产业博览会主办单位",
+      "publisher": "新浪陕西",
+      "url": "https://sx.sina.cn/city/2026-09-22/detail-inisspzm2157873.d.html",
+      "published_at": "2026-09-22",
+      "note": "12月18–20日 西安浐灞国际会展中心3号馆"
     }
   ],
   "news": [
@@ -219,6 +235,26 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-14-6b1f6aa177b7",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f6aa177b70native.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "段云子已跟训，有望加盟陕西联合",
+      "summary": "据懂球帝报道，1995 年出生的进攻型中场段云子已随队跟训，媒体消息称其基本谈妥加盟陕西联合，但截至发稿尚未见俱乐部正式官宣。段云子曾随武汉三镇连夺中乙、中甲、中超冠军，2026 赛季效力广东广州豹。",
+      "category": "transfer",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "dqd-2026-12-15-duanyunzi",
+      "source_url": "https://www.dongqiudi.com/articles/6758824.html"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "陕西联合成为2026中国西部首届足球产业博览会主办单位",
+      "summary": "2026 中国西部首届足球产业博览会将于 12 月 18 日至 20 日在西安浐灞国际会展中心 3 号馆举行，陕西联合足球俱乐部为主办单位，规划展览面积约 1 万平方米，预计接待专业观众 1.5 万人次、大众观众 3 万人次以上。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "sina-2026-09-22-football-expo",
+      "source_url": "https://sx.sina.cn/city/2026-09-22/detail-inisspzm2157873.d.html"
     }
   ],
   "updates": [
@@ -301,6 +337,14 @@
       "status": "completed",
       "completed_at": "2026-12-15",
       "detail": "自动抓取 2026-12-13 至 2026-12-15 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261215-081702.sql.gz。"
+    },
+    {
+      "loop_index": 109,
+      "phase": "阶段109",
+      "title": "人工核实补充：新增 2 条（转会 / 俱乐部活动）",
+      "status": "completed",
+      "completed_at": "2026-12-15",
+      "detail": "人工检索并核对原文后补充：懂球帝 2026-12-15 段云子跟训（转会传闻，未官宣）；新浪陕西 2026-09-22 西部首届足球产业博览会主办单位（12月18-20日）。同步生成 6 张打印级海报（300dpi / 3mm 出血 / 含 YUJINGAI 标识），经 /api/posters 提供下载。"
     }
   ]
 }

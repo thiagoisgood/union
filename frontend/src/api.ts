@@ -204,6 +204,35 @@ export type Overview = {
   };
 };
 
+export type PosterItem = {
+  id: string;
+  title: string;
+  kicker: string;
+  category: string;
+  category_label: string;
+  date: string;
+  summary: string;
+  source_name: string;
+  source_url: string;
+  source_note: string;
+  png: string;
+  pdf: string;
+  thumb: string;
+  width: number;
+  height: number;
+  dpi: number;
+};
+
+export type PosterIndex = {
+  generated_at: string | null;
+  dpi?: number;
+  page_mm?: number[];
+  trim_mm?: number[];
+  bleed_mm?: number;
+  print_note?: string;
+  items: PosterItem[];
+};
+
 const BASE = "/api";
 
 async function get<T>(path: string): Promise<T> {
@@ -228,4 +257,5 @@ export const api = {
   sources: () => get<Source[]>("/sources"),
   progress: () => get<ProgressItem[]>("/progress"),
   audit: () => get<Audit>("/audit"),
+  posters: () => get<PosterIndex>("/posters"),
 };

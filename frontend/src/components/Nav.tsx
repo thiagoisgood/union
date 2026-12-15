@@ -5,6 +5,7 @@ const links = [
   { to: "/", label: "首页" },
   { to: "/history", label: "历史沿革" },
   { to: "/news", label: "新闻" },
+  { to: "/posters", label: "海报" },
   { to: "/squad", label: "球员" },
   { to: "/staff", label: "教练组" },
   { to: "/results", label: "战绩" },

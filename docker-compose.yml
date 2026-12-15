@@ -28,6 +28,9 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg2://union:${POSTGRES_PASSWORD:-union_local_dev}@union-db:5432/union
       TZ: Asia/Shanghai
+      POSTER_DIR: /app/posters
+    volumes:
+      - ./data/posters:/app/posters:ro
     depends_on:
       union-db:
         condition: service_healthy

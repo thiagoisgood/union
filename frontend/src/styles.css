@@ -4564,3 +4564,104 @@ p {
 .news-month .timeline {
   margin-bottom: 0;
 }
+
+/* ---------- 海报下载 ---------- */
+
+.poster-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.poster-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.poster-thumb {
+  display: block;
+  background: #08080b;
+  border-bottom: 1px solid var(--line);
+}
+
+.poster-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 210 / 297;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.4s ease;
+}
+
+.poster-card:hover .poster-thumb img {
+  transform: scale(1.02);
+}
+
+.poster-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 22px 24px;
+  flex: 1;
+}
+
+.poster-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.poster-top time {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.poster-card h3 {
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.poster-card p {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.poster-card .poster-source {
+  font-size: 12px;
+  color: rgba(157, 154, 146, 0.9);
+}
+
+.poster-source a:hover {
+  color: var(--gold);
+}
+
+.poster-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.poster-actions .btn {
+  justify-content: center;
+  padding: 11px 18px;
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .poster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .poster-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -15,6 +15,7 @@ const Fans = lazy(() => import("./pages/Fans").then((m) => ({ default: m.Fans })
 const News = lazy(() => import("./pages/News").then((m) => ({ default: m.News })));
 const Progress = lazy(() => import("./pages/Progress").then((m) => ({ default: m.Progress })));
 const Sources = lazy(() => import("./pages/Sources").then((m) => ({ default: m.Sources })));
+const Posters = lazy(() => import("./pages/Posters").then((m) => ({ default: m.Posters })));
 const ComingSoon = lazy(() =>
   import("./pages/ComingSoon").then((m) => ({ default: m.ComingSoon })),
 );
@@ -58,6 +59,7 @@ export default function App() {
             <Route path="/news" element={<News />} />
             <Route path="/progress" element={<Progress />} />
             <Route path="/sources" element={<Sources />} />
+            <Route path="/posters" element={<Posters />} />
             <Route
               path="*"
               element={

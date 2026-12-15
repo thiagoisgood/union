@@ -1,8 +1,12 @@
 from contextlib import asynccontextmanager
+import json
+import os
 import re
+from pathlib import Path
 
 from fastapi import Depends, FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy import func, inspect, or_, select
 from sqlalchemy.orm import Session
 
@@ -45,6 +49,22 @@ app.add_middleware(
     allow_methods=["GET"],
     allow_headers=["*"],
 )
+
+# 打印级海报：index 由 scripts/generate_posters.py 生成，文件目录只读挂载
+POSTER_DIR = Path(os.environ.get("POSTER_DIR") or Path(__file__).with_name("posters"))
+POSTER_DIR.mkdir(parents=True, exist_ok=True)
+app.mount("/api/posters/file", StaticFiles(directory=str(POSTER_DIR)), name="poster-files")
+
+
+@app.get("/api/posters")
+def posters():
+    index = POSTER_DIR / "index.json"
+    if not index.exists():
+        return {"generated_at": None, "items": []}
+    try:
+        return json.loads(index.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return {"generated_at": None, "items": []}
 
 
 @app.get("/api/health")

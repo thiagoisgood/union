@@ -2071,3 +2071,12 @@
 
 - 2026-12-14 · 省港杯中国香港初选名单：孙铭谦、吴宇曦、巴拉克等中超球员在列（https://news.zhibo8.com/zuqiu/2026-12-14/6b1f6aa177b70native.htm）
 
+## 人工核实补充 · 2026-12-15
+
+人工检索并逐条核对原文后，向新闻库补充 2 条通过核实的消息（`backend/app/auto_data.json`，version 11）：
+
+- 2026-12-15 · 转会：段云子已跟训，有望加盟陕西联合（转会传闻、尚未官宣；来源懂球帝 https://www.dongqiudi.com/articles/6758824.html）
+- 2026-09-22 · 俱乐部：陕西联合成为 2026 中国西部首届足球产业博览会主办单位（12/18–20 西安浐灞国际会展中心 3 号馆；来源新浪陕西 https://sx.sina.cn/city/2026-09-22/detail-inisspzm2157873.d.html）
+
+同时上线打印级海报下载页 `/posters`：`scripts/generate_posters.py` 生成 6 张核实内容海报（A4 300 DPI、3mm 出血、裁切标记、含 YUJINGAI 标识），输出 PNG / PDF / 缩略图至 `data/posters/`（不入 git），后端经 `/api/posters` 与 `/api/posters/file/*` 提供。核实范围还包含此前已收录的 2026 中甲季军、2027 冬训、双线赴欧跟训、会员制第四年（15,903 名会员）等条目；未检索到 2026 年新的会员大会公开报道，故未新增，避免编造。
+
