@@ -25,3 +25,4 @@
 {"ts": "20261215-081702", "status": "success", "accepted": 1, "commit": "14d66838eed6ef2ac189f6cde8a27385a66fe1a7", "tag": "site-20261215-0817"}
 {"ts": "20261215-170243", "status": "manual_verified", "accepted": 2, "commit": "e3903e5c098aaca6d861d189a956bf2451e02b77", "tag": "site-20261215-1702"}
 {"ts": "20261216-081701", "status": "no_new_items", "candidates": 1}
+{"ts": "20261217-081702", "status": "no_new_items", "candidates": 0}
