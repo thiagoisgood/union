@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updated_at": "2026-12-15T16:56:05+08:00",
+  "version": 12,
+  "updated_at": "2026-12-20T08:17:02+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -113,6 +113,46 @@
       "url": "https://sx.sina.cn/city/2026-09-22/detail-inisspzm2157873.d.html",
       "published_at": "2026-09-22",
       "note": "12月18–20日 西安浐灞国际会展中心3号馆"
+    },
+    {
+      "key": "zb-2026-12-19-6b267ab70324",
+      "title": "打几分？21岁王博豪16个月出战30场荷乙 身价7.5万欧升至22.5万",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b267ab703247native.htm",
+      "published_at": "2026-12-19",
+      "note": "定时任务自动抓取（20261220-081701）"
+    },
+    {
+      "key": "zb-2026-12-19-6b26710e67f3",
+      "title": "王博豪告别邓伯什：荷兰旅途已画上句号 未来会再次挑战这座山峰",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b26710e67f3bnative.htm",
+      "published_at": "2026-12-19",
+      "note": "定时任务自动抓取（20261220-081701）"
+    },
+    {
+      "key": "zb-2026-12-19-6b266c687fa8",
+      "title": "2026年度陕西联合足球俱乐部第四届会员大会圆满落幕",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b266c687fa83native.htm",
+      "published_at": "2026-12-19",
+      "note": "定时任务自动抓取（20261220-081701）"
+    },
+    {
+      "key": "zb-2026-12-19-6b263d618123",
+      "title": "陕西联合投资人：新赛季目标冲超+盈亏平衡，阵容将非常有竞争力",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b263d6181236native.htm",
+      "published_at": "2026-12-19",
+      "note": "定时任务自动抓取（20261220-081701）"
+    },
+    {
+      "key": "zb-2026-12-19-6b26399b5dfc",
+      "title": "陕西联合投资人：王博豪将提前半年回归陕西联合，帮助球队冲超",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b26399b5dfc1native.htm",
+      "published_at": "2026-12-19",
+      "note": "定时任务自动抓取（20261220-081701）"
     }
   ],
   "news": [
@@ -255,6 +295,56 @@
       "is_controversy": false,
       "source_key": "sina-2026-09-22-football-expo",
       "source_url": "https://sx.sina.cn/city/2026-09-22/detail-inisspzm2157873.d.html"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "打几分？21岁王博豪16个月出战30场荷乙 身价7.5万欧升至22.5万",
+      "summary": "21岁后腰王博豪在不久前通过个人社媒确认，自己已经结束了首段留洋生涯。根据此前陕西联合投资人透露，王博豪将提前半年回归陕西联合，帮助球队冲超。",
+      "category": "honor",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-19-6b267ab70324",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b267ab703247native.htm"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "王博豪告别邓伯什：荷兰旅途已画上句号 未来会再次挑战这座山峰",
+      "summary": "陕西联合投资人李英透露，21岁留洋球员王博豪将提前半年回归陕西联合，帮助球队冲超。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-19-6b26710e67f3",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b26710e67f3bnative.htm"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "2026年度陕西联合足球俱乐部第四届会员大会圆满落幕",
+      "summary": "2026年12月19日，2026年度陕西联合足球俱乐部第四届会员大会于西安曲江电竞中心顺利举办。",
+      "category": "fans",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-19-6b266c687fa8",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b266c687fa83native.htm"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "陕西联合投资人：新赛季目标冲超+盈亏平衡，阵容将非常有竞争力",
+      "summary": "据博主“一丝口”报道，陕西联合投资人李英透露，2027赛季陕西联合的目标是冲超和盈亏平衡。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-19-6b263d618123",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b263d6181236native.htm"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "陕西联合投资人：王博豪将提前半年回归陕西联合，帮助球队冲超",
+      "summary": "据博主“一丝口”报道，陕西联合投资人李英透露，留洋球员王博豪将提前半年回归陕西联合，帮助球队冲超。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-19-6b26399b5dfc",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b26399b5dfc1native.htm"
     }
   ],
   "updates": [
@@ -345,6 +435,14 @@
       "status": "completed",
       "completed_at": "2026-12-15",
       "detail": "人工检索并核对原文后补充：懂球帝 2026-12-15 段云子跟训（转会传闻，未官宣）；新浪陕西 2026-09-22 西部首届足球产业博览会主办单位（12月18-20日）。同步生成 6 张打印级海报（300dpi / 3mm 出血 / 含 YUJINGAI 标识），经 /api/posters 提供下载。"
+    },
+    {
+      "loop_index": 110,
+      "phase": "阶段110",
+      "title": "定时更新：新增 5 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-20",
+      "detail": "自动抓取 2026-12-18 至 2026-12-20 的直播吧足球资讯，筛选陕西联合相关 5 条，通过校验 5 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261220-081701.sql.gz。"
     }
   ]
 }
