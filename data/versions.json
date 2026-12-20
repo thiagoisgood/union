@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "tag": "site-20261220-0817",
+      "commit": "ae5f0fb91437c71f0c3a235e6c92e38c934a3239",
+      "db_backup": "data/backups/db-20261220-081701.sql.gz",
+      "created_at": "2026-12-20T08:17:19+08:00"
+    },
+    {
       "tag": "site-20261215-1702",
       "commit": "5de821cc87c8436ae11cb8afd579df55d0a60812",
       "db_backup": "data/backups/db-prep-posters-20261215-165646.sql.gz",
@@ -11,12 +17,6 @@
       "commit": "30653abd2173f4e013cf2d126f910c0c598642d3",
       "db_backup": "data/backups/db-20261215-081702.sql.gz",
       "created_at": "2026-12-15T08:17:18+08:00"
-    },
-    {
-      "tag": "site-20261212-0817",
-      "commit": "e5d5060fc90829cb68b638cb0c2514526323681d",
-      "db_backup": "data/backups/db-20261212-081702.sql.gz",
-      "created_at": "2026-12-12T08:17:21+08:00"
     }
   ]
 }
