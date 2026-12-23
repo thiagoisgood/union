@@ -89,6 +89,22 @@ const assemblies = [
       "俱乐部披露 2025 年 1—11 月仍处亏损，由投资人补足；非营利组织注册进度同步通报。",
     ],
   },
+  {
+    year: "2026",
+    date: "2026-12-19",
+    name: "2026 年度暨第四届会员大会",
+    location: "西安曲江电竞中心",
+    scale: "一千二百余人到场 · 主题「扎根・向新」",
+    points: [
+      "由媒体人颜强主持，俱乐部投资人李英、一线队代表、企业会员与赞助商代表、常设会议代表、球迷组织会员、荣耀会员、媒体及会员代表共 1,200 余人参会。",
+      "表决通过 2026 年度运营工作汇报与竞训工作总结；竞训报告披露一线队中甲季军、四名 U21 球员同场首发创队史纪录、U20 梯队建队元年获中青赛全国第四。",
+      "通报非营利组织注册推进情况：2026 年从章程研讨到登记手续办理均有球迷会员参与，践行「球迷的组织球迷建」的共治理念。",
+      "授予田旭、陈美荣、王柏塬赛季主客场全勤会员（田旭、陈美荣自 2024 年起连续三个赛季全勤）；授予 06257 号创始会员刘永安「00006 号终身荣誉会员」称号。",
+      "主教练陈涛视频寄语：坚守拼搏、绝不主动放弃；重视年轻球员培养但不刻意追求「青春风暴」，实力才是上场的唯一标准；新赛季重点攻克客场顽疾。",
+      "投资人李英公布 2027 赛季「冲超・财务平衡」双核心目标，重申五大核心理念与以进攻足球、433 阵型为主、培养年轻球员为核心的足球哲学；大会落幕后 2027 年度会员加入及续费通道正式开启。",
+      "俱乐部与西安华瀚嘉天文化产业、西安宏府投资控股集团签署球迷主题空间战略合作，首站落地西安宏府大厦，打造集观赛、社交、文化体验、潮玩消费于一体的球迷阵地。",
+    ],
+  },
 ];
 
 const tiers = [
@@ -111,9 +127,14 @@ const stories = [
     text: "国内距西安最远的会员来自新疆喀什。对西北狼来说，主场不只属于西安或渭南，而是一条跨越西北的球迷路线。",
   },
   {
-    stat: "2 个赛季",
+    stat: "3 个赛季",
     title: "主客场全勤",
-    text: "终身荣誉会员张宏、会员陈美荣与田旭均连续两个赛季实现主客场全勤。从渭南主场到全国各地，他们用出勤记录定义「陪伴」。",
+    text: "2026 赛季，田旭、陈美荣、王柏塬实现全赛季主客场全勤；其中田旭、陈美荣自 2024 年球队踏上职业联赛以来，已连续三个赛季保持主客场全勤。从渭南主场到全国各地，他们用出勤记录定义「陪伴」。",
+  },
+  {
+    stat: "00006 号",
+    title: "跨越生死的热爱",
+    text: "2026 年 12 月第四届会员大会上，俱乐部授予 06257 号创始会员刘永安「00006 号终身荣誉会员」称号；他的女儿刘倩到场代为领奖，球员代表冯伯元送上纪念礼品。",
   },
   {
     stat: "1,801 票",
@@ -127,11 +148,12 @@ const governance = [
   { value: "281", label: "会员代表投票通过 2026 四大目标" },
   { value: "3,480 / 3,780", label: "俱乐部更名会员投票赞成票 / 总票数" },
   { value: "15,903", label: "2026 年度会员总数（通道关闭时）" },
+  { value: "1,200+", label: "第四届会员大会到场人数（2026-12-19）" },
 ];
 
 export function Fans() {
   const { data, loading, error } = useApi(api.fanEvents, []);
-  const [assemblyIndex, setAssemblyIndex] = useState(2);
+  const [assemblyIndex, setAssemblyIndex] = useState(3);
   const [growthMode, setGrowthMode] = useState<"total" | "firstDay">("total");
   const [terrace, setTerrace] = useState<Asset | null>(null);
 
@@ -267,7 +289,7 @@ export function Fans() {
         <div className="page-stats">
           <div><strong>{MEMBERS_2026.toLocaleString()}</strong><span>2026 年度会员</span></div>
           <div><strong>{FOUNDING.toLocaleString()}</strong><span>2023 创始会员</span></div>
-          <div><strong>3</strong><span>届会员大会</span></div>
+          <div><strong>4</strong><span>届会员大会</span></div>
           <div><strong>{FAN_STAKE}%</strong><span>球迷机构持股</span></div>
         </div>
       </section>
@@ -387,10 +409,10 @@ export function Fans() {
           <Reveal delay={80}>
             <div className="card governance-card">
               <p className="kicker">MEMBERSHIP WINDOW</p>
-              <h3>2026 年度通道已关闭</h3>
+              <h3>2027 年度通道已开启</h3>
               <p>
-                为保障会员权益，俱乐部决定于 {CLOSE_DATE} 关闭 2026 年度会员加入渠道。
-                2027 年度会员加入渠道将于 2026 年度会员大会后开放，具体开放时间将在决定后公布。
+                为保障会员权益，俱乐部曾于 {CLOSE_DATE} 关闭 2026 年度会员加入渠道。
+                2026 年 12 月 19 日第四届会员大会落幕后，2027 年度会员加入及续费通道正式开启。
               </p>
               <div className="governance-list">
                 <div>
@@ -402,8 +424,8 @@ export function Fans() {
                   <span>2026 年度会员通道关闭</span>
                 </div>
                 <div>
-                  <strong>待公布</strong>
-                  <span>2027 年度通道开放时间（会员大会后）</span>
+                  <strong>2026-12-19</strong>
+                  <span>第四届会员大会后，2027 年度通道正式开启</span>
                 </div>
               </div>
             </div>
@@ -414,9 +436,10 @@ export function Fans() {
       <section className="section">
         <div className="section-head">
           <p className="kicker">ASSEMBLIES</p>
-          <h2>三届会员大会</h2>
+          <h2>四届会员大会</h2>
           <p className="section-note">
-            从球场里的万人聚会，到报告厅里的会议式表决。形式在变，会员审议与投票的机制在延续。
+            从球场里的万人聚会，到报告厅里的会议式表决，再到电竞中心里一千二百余人的年度相聚。
+            形式在变，会员审议与投票的机制在延续。
           </p>
         </div>
 
@@ -498,8 +521,9 @@ export function Fans() {
               <h3>球迷进入董事会与监事会</h3>
               <p>
                 2024 年 12 月，会员投票产生会员董事张经峰、何宇明与会员监事支高星；
-                2025 年会员大会上，时任会员董事魏淦辉、监事支高星作年度述职。重大事项由会员代表表决，
-                非营利组织注册进度也向会员通报。
+                2025 年会员大会上，时任会员董事魏淦辉、监事支高星作年度述职。
+                2026 年 12 月第四届会员大会上，项目负责人柏恒通报非营利组织注册推进情况，
+                表示将从章程研讨走向登记办理，持续完善制度、推动治理透明化。重大事项由会员代表表决。
               </p>
               <div className="governance-list">
                 {governance.map((g) => (
