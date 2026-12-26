@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updated_at": "2026-12-24T08:17:02+08:00",
+  "version": 15,
+  "updated_at": "2026-12-26T08:17:02+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -185,6 +185,14 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b92cec39e5native.htm",
       "published_at": "2026-12-23",
       "note": "定时任务自动抓取（20261224-081701）"
+    },
+    {
+      "key": "zb-2026-12-25-6b2e5fd7879b",
+      "title": "22岁中场魏渝人长文告别陕西联合：虽然暂且告别 但依旧热爱陕西",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e5fd7879b3native.htm",
+      "published_at": "2026-12-25",
+      "note": "定时任务自动抓取（20261226-081701）"
     }
   ],
   "news": [
@@ -417,6 +425,16 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-23-6b2b92cec39e",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b92cec39e5native.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "22岁中场魏渝人长文告别陕西联合：虽然暂且告别 但依旧热爱陕西",
+      "summary": "22岁陕西联合中场魏渝人社媒发布长文，自宣离开球队。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-25-6b2e5fd7879b",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e5fd7879b3native.htm"
     }
   ],
   "updates": [
@@ -531,6 +549,14 @@
       "status": "completed",
       "completed_at": "2026-12-24",
       "detail": "自动抓取 2026-12-22 至 2026-12-24 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261224-081701.sql.gz。"
+    },
+    {
+      "loop_index": 113,
+      "phase": "阶段113",
+      "title": "定时更新：新增 1 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-26",
+      "detail": "自动抓取 2026-12-24 至 2026-12-26 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261226-081701.sql.gz。"
     }
   ]
 }
