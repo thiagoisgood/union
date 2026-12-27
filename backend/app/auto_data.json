@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updated_at": "2026-12-26T08:17:02+08:00",
+  "version": 16,
+  "updated_at": "2026-12-27T08:17:03+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -193,6 +193,62 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e5fd7879b3native.htm",
       "published_at": "2026-12-25",
       "note": "定时任务自动抓取（20261226-081701）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2fb4fced21",
+      "title": "埋头🐺 苦练💧 冬训进行时🔥",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2fb4fced21anative.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2f8bb0b79e",
+      "title": "记者：陕西联合新内援杨意林已在队中，热身赛对手其一是广州豹",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8bb0b79e1native.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2f8712d04b",
+      "title": "朱艺：FIFA要求转会窗口至少8周，因此开赛后中超球队还能引援",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8712d04b0native.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2f86765571",
+      "title": "U22外援！国外中介：招募05后球员去中国踢球，月薪1000-2500美元",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f867655715native.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2f867ee1b0",
+      "title": "国际足联要求窗口至少8周，窗口将在中超开赛后才关闭",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f867ee1b04native.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2f82584913",
+      "title": "官方：2027赛季中超冬窗1月1日-3月1日开启，夏窗6月24日-8月5日",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f82584913bnative.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
+    },
+    {
+      "key": "zb-2026-12-26-6b2f7fbca6be",
+      "title": "陕西联合一线队集结佛山 开启第二阶段冬训",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f7fbca6be9native.htm",
+      "published_at": "2026-12-26",
+      "note": "定时任务自动抓取（20261227-081702）"
     }
   ],
   "news": [
@@ -435,6 +491,76 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-25-6b2e5fd7879b",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e5fd7879b3native.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "埋头🐺 苦练💧 冬训进行时🔥",
+      "summary": "直播吧 2026-12-26 报道，详见原文。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2fb4fced21",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2fb4fced21anative.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "记者：陕西联合新内援杨意林已在队中，热身赛对手其一是广州豹",
+      "summary": "12月23日，陕西联合一线队抵达佛山，开启第二阶段冬训。记者程文莉透露，陕西新内援杨意林已经在队中，外援应该要等到1月初。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2f8bb0b79e",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8bb0b79e1native.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "朱艺：FIFA要求转会窗口至少8周，因此开赛后中超球队还能引援",
+      "summary": "据朱艺在社媒发文称，由于国际足联要求转会窗口至少8周，下赛季中超开赛较早的情况下转会窗将在开赛后关闭，开赛后仍可引援；而注册窗口设在转会窗后一天，是为防止卡点转会来不及完成注册。",
+      "category": "transfer",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2f8712d04b",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8712d04b0native.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "U22外援！国外中介：招募05后球员去中国踢球，月薪1000-2500美元",
+      "summary": "近日，国外足球中介My Football Future在社交媒体发布招募帖，面向2005年及以后出生的球员，提供赴中国争取职业合同的机会。",
+      "category": "match",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2f86765571",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f867655715native.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "国际足联要求窗口至少8周，窗口将在中超开赛后才关闭",
+      "summary": "两个注意点：1，由于国际足联要求窗口至少8周，因此在下赛季开赛较早的情况下，窗口将在中超开赛后才关闭，即开赛后还可以引进球员。2，所谓注册窗口在转会窗后一天，是人性化地让俱乐部完成转会手续后，还有一天时间可以完成球员注册工作，防止卡点转会，没来及注册的情况。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2f867ee1b0",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f867ee1b04native.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "官方：2027赛季中超冬窗1月1日-3月1日开启，夏窗6月24日-8月5日",
+      "summary": "中足联官方发布公告，宣布中超、中甲、中乙三级职业联赛的2027赛季转会窗口时间。其中中超冬窗于2027年1月1日-3月1日开启，夏窗于6月24日-8月5日开启。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2f82584913",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f82584913bnative.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "陕西联合一线队集结佛山 开启第二阶段冬训",
+      "summary": "12月11日，陕西联合一线队完成集结，正式进入2027赛季备战周期。为期约两周的恢复训练、体能储备结束后，12月23日，球队抵达广东佛山，进入第二阶段集中训练，预计持续至2027年2月初。",
+      "category": "club",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-26-6b2f7fbca6be",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f7fbca6be9native.htm"
     }
   ],
   "updates": [
@@ -557,6 +683,14 @@
       "status": "completed",
       "completed_at": "2026-12-26",
       "detail": "自动抓取 2026-12-24 至 2026-12-26 的直播吧足球资讯，筛选陕西联合相关 1 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261226-081701.sql.gz。"
+    },
+    {
+      "loop_index": 114,
+      "phase": "阶段114",
+      "title": "定时更新：新增 7 条新闻",
+      "status": "completed",
+      "completed_at": "2026-12-27",
+      "detail": "自动抓取 2026-12-25 至 2026-12-27 的直播吧足球资讯，筛选陕西联合相关 8 条，通过校验 7 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261227-081702.sql.gz。"
     }
   ]
 }
