@@ -40,3 +40,4 @@
 {"ts": "20261229-081701", "status": "no_new_items", "candidates": 1}
 {"ts": "20261230-081701", "status": "no_new_items", "candidates": 0}
 {"ts": "20261231-081701", "status": "no_new_items", "candidates": 0}
+{"ts": "20270101-081701", "status": "success", "accepted": 2, "commit": "56a39019c1d97f46f41cdb3b226eb96ebfcc7e47", "tag": "site-20270101-0817"}
