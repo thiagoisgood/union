@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updated_at": "2026-12-28T08:17:02+08:00",
+  "version": 18,
+  "updated_at": "2027-01-01T08:17:03+08:00",
   "sources": [
     {
       "key": "zb-2026-11-22-6b02c207cb5c",
@@ -257,6 +257,22 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b3120b011dcdnative.htm",
       "published_at": "2026-12-27",
       "note": "定时任务自动抓取（20261228-081701）"
+    },
+    {
+      "key": "zb-2026-12-31-6b35d77cee71",
+      "title": "记者：陕西联合热身赛2-1战胜广州豹，双方均以全华班出战",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35d77cee714native.htm",
+      "published_at": "2026-12-31",
+      "note": "定时任务自动抓取（20270101-081701）"
+    },
+    {
+      "key": "zb-2026-12-31-6b35b6a206f9",
+      "title": "津媒：津门虎门将教练加盟陕西联合，他球员生涯曾被梅西奔袭破门",
+      "publisher": "直播吧",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35b6a206f9fnative.htm",
+      "published_at": "2026-12-31",
+      "note": "定时任务自动抓取（20270101-081701）"
     }
   ],
   "news": [
@@ -579,6 +595,26 @@
       "is_controversy": false,
       "source_key": "zb-2026-12-27-6b3120b011dc",
       "source_url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b3120b011dcdnative.htm"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "记者：陕西联合热身赛2-1战胜广州豹，双方均以全华班出战",
+      "summary": "据记者程文莉消息，在昨天下午进行的一场热身赛中，陕西联合战胜广东广州豹，双方均以全华班出战。",
+      "category": "match",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-31-6b35d77cee71",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35d77cee714native.htm"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "津媒：津门虎门将教练加盟陕西联合，他球员生涯曾被梅西奔袭破门",
+      "summary": "据天津媒体《今晚报》报道，天津津门虎门将教练路易斯·加西亚转投中甲球队陕西联合。",
+      "category": "transfer",
+      "scope": "recent",
+      "is_controversy": false,
+      "source_key": "zb-2026-12-31-6b35b6a206f9",
+      "source_url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35b6a206f9fnative.htm"
     }
   ],
   "updates": [
@@ -717,6 +753,14 @@
       "status": "completed",
       "completed_at": "2026-12-28",
       "detail": "自动抓取 2026-12-26 至 2026-12-28 的直播吧足球资讯，筛选陕西联合相关 8 条，通过校验 1 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20261228-081701.sql.gz。"
+    },
+    {
+      "loop_index": 116,
+      "phase": "阶段116",
+      "title": "定时更新：新增 2 条新闻",
+      "status": "completed",
+      "completed_at": "2027-01-01",
+      "detail": "自动抓取 2026-12-30 至 2027-01-01 的直播吧足球资讯，筛选陕西联合相关 2 条，通过校验 2 条并入库；校验含日期格式、原文链接可达与标题相似度、同日期去重、与站内比赛比分交叉比对。数据库备份：db-20270101-081701.sql.gz。"
     }
   ]
 }
